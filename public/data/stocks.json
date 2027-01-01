@@ -1,879 +1,879 @@
 {
   "stocks": [
     {
-      "ticker": "DBL",
-      "name": "Dilip Buildcon",
-      "close": 392.5,
-      "change": 15.5,
-      "volGainPct": 393.4,
+      "ticker": "ZYDUSWELL",
+      "name": "Zydus Wellness",
+      "close": 439.5,
+      "change": 3.97,
+      "volGainPct": 367.29,
       "isPositive": true
     },
     {
-      "ticker": "UNIVCABLES",
-      "name": "Universal Cables",
-      "close": 1033.4,
-      "change": 9.63,
-      "volGainPct": 378.39,
+      "ticker": "HIRECT",
+      "name": "Hind Rectifiers",
+      "close": 656.65,
+      "change": 19.3,
+      "volGainPct": 354.65,
       "isPositive": true
     },
     {
-      "ticker": "TIRUMALCHM",
-      "name": "Thirumalai Chemicals",
-      "close": 104.4,
-      "change": 8.41,
-      "volGainPct": 376.9,
+      "ticker": "GNA",
+      "name": "Gna Axles",
+      "close": 539.85,
+      "change": 11.9,
+      "volGainPct": 346.78,
       "isPositive": true
     },
     {
-      "ticker": "QUINTEGRA",
-      "name": "Quintegra Solutions",
-      "close": 6.94,
-      "change": 1.9,
-      "volGainPct": 358.66,
+      "ticker": "DLINKINDIA",
+      "name": "D-link (india)",
+      "close": 415.0,
+      "change": 4.74,
+      "volGainPct": 330.29,
       "isPositive": true
     },
     {
-      "ticker": "BLBLIMITED",
-      "name": "Blb",
-      "close": 11.27,
-      "change": -11.0,
-      "volGainPct": 351.58,
-      "isPositive": false
-    },
-    {
-      "ticker": "BHARATWIRE",
-      "name": "Bharat Wire Ropes",
-      "close": 138.63,
-      "change": 16.0,
-      "volGainPct": 342.2,
+      "ticker": "BALAJITELE",
+      "name": "Balaji Telefilms",
+      "close": 96.94,
+      "change": 8.76,
+      "volGainPct": 327.24,
       "isPositive": true
     },
     {
-      "ticker": "SETCO",
-      "name": "Setco Automotive",
-      "close": 15.21,
-      "change": 5.11,
-      "volGainPct": 328.38,
+      "ticker": "JPOLYINVST",
+      "name": "Jindal Poly Investment And Finance Company",
+      "close": 1202.1,
+      "change": 14.3,
+      "volGainPct": 304.08,
       "isPositive": true
     },
     {
-      "ticker": "WANBURY",
-      "name": "Wanbury",
-      "close": 168.46,
-      "change": 10.9,
-      "volGainPct": 322.41,
+      "ticker": "VAIBHAVGBL",
+      "name": "Vaibhav Global",
+      "close": 150.91,
+      "change": 4.92,
+      "volGainPct": 288.69,
       "isPositive": true
     },
     {
-      "ticker": "NELCAST",
-      "name": "Nelcast",
-      "close": 214.36,
-      "change": 18.8,
-      "volGainPct": 317.42,
+      "ticker": "JBMA",
+      "name": "Jbm Auto",
+      "close": 456.1,
+      "change": 5.48,
+      "volGainPct": 277.34,
       "isPositive": true
     },
     {
-      "ticker": "SUPERHOUSE",
-      "name": "Superhouse",
-      "close": 144.96,
-      "change": -7.5,
-      "volGainPct": 308.62,
-      "isPositive": false
-    },
-    {
-      "ticker": "HINDCOPPER",
-      "name": "Hindustan Copper",
-      "close": 372.1,
-      "change": 6.9,
-      "volGainPct": 302.23,
-      "isPositive": true
-    },
-    {
-      "ticker": "GALLANTT",
-      "name": "Gallantt Metal",
-      "close": 524.3,
-      "change": 2.27,
-      "volGainPct": 296.35,
-      "isPositive": true
-    },
-    {
-      "ticker": "MAGNUM",
-      "name": "Magnum Ventures",
-      "close": 17.38,
-      "change": 1.4,
-      "volGainPct": 269.05,
-      "isPositive": true
-    },
-    {
-      "ticker": "BYKE",
-      "name": "The Byke Hospitality",
-      "close": 24.29,
-      "change": 2.4,
-      "volGainPct": 255.62,
+      "ticker": "DCMSHRIRAM",
+      "name": "Dcm Shriram",
+      "close": 800.25,
+      "change": 2.98,
+      "volGainPct": 238.27,
       "isPositive": true
     },
     {
       "ticker": "ASTEC",
       "name": "Astec Lifesciences",
-      "close": 434.4,
-      "change": -5.0,
-      "volGainPct": 238.34,
-      "isPositive": false
-    },
-    {
-      "ticker": "MOLDTECH",
-      "name": "Mold-tek Technologies",
-      "close": 77.3,
-      "change": 9.36,
-      "volGainPct": 237.57,
+      "close": 489.0,
+      "change": 12.5,
+      "volGainPct": 225.92,
       "isPositive": true
     },
     {
-      "ticker": "KOLTEPATIL",
-      "name": "Kolte - Patil Developers",
-      "close": 386.35,
-      "change": -5.3,
-      "volGainPct": 237.47,
-      "isPositive": false
-    },
-    {
-      "ticker": "RESPONIND",
-      "name": "Responsive Industries",
-      "close": 131.99,
-      "change": 3.21,
-      "volGainPct": 223.74,
+      "ticker": "OILCOUNTUB",
+      "name": "Oil Country Tubular",
+      "close": 63.71,
+      "change": 9.97,
+      "volGainPct": 220.97,
       "isPositive": true
     },
     {
-      "ticker": "GOLDTECH",
-      "name": "Goldstone Technologies",
-      "close": 39.19,
-      "change": -2.7,
-      "volGainPct": 215.89,
-      "isPositive": false
-    },
-    {
-      "ticker": "SHOPERSTOP",
-      "name": "Shoppers Stop",
-      "close": 430.7,
-      "change": 5.01,
-      "volGainPct": 188.27,
+      "ticker": "AVANTIFEED",
+      "name": "Avanti Feeds",
+      "close": 756.25,
+      "change": 3.4,
+      "volGainPct": 202.11,
       "isPositive": true
     },
     {
-      "ticker": "INFOMEDIA",
-      "name": "Infomedia Press",
-      "close": 4.31,
-      "change": -12.0,
-      "volGainPct": 180.61,
+      "ticker": "GODREJIND",
+      "name": "Godrej Industries",
+      "close": 1026.6,
+      "change": -0.4,
+      "volGainPct": 196.53,
       "isPositive": false
     },
     {
-      "ticker": "NITCO",
-      "name": "Nitco",
-      "close": 77.13,
-      "change": 8.71,
-      "volGainPct": 180.22,
+      "ticker": "FINPIPE",
+      "name": "Finolex Industries",
+      "close": 128.94,
+      "change": 2.44,
+      "volGainPct": 193.46,
       "isPositive": true
     },
     {
-      "ticker": "HCG",
-      "name": "Healthcare Global Enterprises",
-      "close": 628.4,
-      "change": -2.2,
-      "volGainPct": 176.55,
-      "isPositive": false
-    },
-    {
-      "ticker": "SHEMAROO",
-      "name": "Shemaroo Entertainment",
-      "close": 81.85,
-      "change": 5.0,
-      "volGainPct": 172.76,
+      "ticker": "SSWL",
+      "name": "Steel Strips Wheels",
+      "close": 514.15,
+      "change": 8.91,
+      "volGainPct": 192.11,
       "isPositive": true
     },
     {
-      "ticker": "GULFPETRO",
-      "name": "Gp Petroleums",
-      "close": 54.6,
-      "change": -6.1,
-      "volGainPct": 171.17,
-      "isPositive": false
-    },
-    {
-      "ticker": "PRAKASH",
-      "name": "Prakash Industries",
-      "close": 90.7,
-      "change": 1.06,
-      "volGainPct": 167.04,
-      "isPositive": true
-    },
-    {
-      "ticker": "LOKESHMACH",
-      "name": "Lokesh Machines",
-      "close": 338.55,
-      "change": 0.2,
-      "volGainPct": 161.42,
+      "ticker": "CUPID",
+      "name": "Cupid",
+      "close": 210.21,
+      "change": 6.08,
+      "volGainPct": 178.17,
       "isPositive": true
     },
     {
       "ticker": "NCC",
       "name": "Ncc",
-      "close": 106.28,
-      "change": -0.4,
-      "volGainPct": 161.25,
+      "close": 105.2,
+      "change": -1.0,
+      "volGainPct": 168.76,
       "isPositive": false
     },
     {
-      "ticker": "KEI",
-      "name": "Kei Industries",
-      "close": 3718.0,
-      "change": 7.63,
-      "volGainPct": 158.05,
+      "ticker": "EICHERMOT",
+      "name": "Eicher Motors",
+      "close": 8846.0,
+      "change": 4.24,
+      "volGainPct": 146.91,
       "isPositive": true
     },
     {
-      "ticker": "BALRAMCHIN",
-      "name": "Balrampur Chini Mills",
-      "close": 688.4,
-      "change": 5.91,
-      "volGainPct": 156.46,
+      "ticker": "KOKUYOCMLN",
+      "name": "Kokuyo Camlin",
+      "close": 70.91,
+      "change": 3.65,
+      "volGainPct": 146.38,
       "isPositive": true
     },
     {
-      "ticker": "RATNAMANI",
-      "name": "Ratnamani Metals & Tubes",
-      "close": 2134.9,
-      "change": 6.59,
-      "volGainPct": 152.99,
-      "isPositive": true
-    },
-    {
-      "ticker": "IMFA",
-      "name": "Indian Metals & Ferro Alloys",
-      "close": 943.75,
-      "change": 0.82,
-      "volGainPct": 149.52,
-      "isPositive": true
-    },
-    {
-      "ticker": "ZEEMEDIA",
-      "name": "Zee Media Corporation",
-      "close": 5.91,
-      "change": -1.5,
-      "volGainPct": 145.37,
+      "ticker": "QUESS",
+      "name": "Quess Corp",
+      "close": 295.75,
+      "change": -1.0,
+      "volGainPct": 143.46,
       "isPositive": false
     },
     {
-      "ticker": "VIPULLTD",
-      "name": "Vipul",
-      "close": 7.04,
-      "change": -0.2,
-      "volGainPct": 140.66,
-      "isPositive": false
-    },
-    {
-      "ticker": "GOLDBEES",
-      "name": "GOLDBEES",
-      "close": 101.44,
-      "change": 0.38,
-      "volGainPct": 137.4,
+      "ticker": "BEML",
+      "name": "Beml",
+      "close": 2528.5,
+      "change": 6.15,
+      "volGainPct": 138.53,
       "isPositive": true
     },
     {
-      "ticker": "RAMCOCEM",
-      "name": "The Ramco Cements",
-      "close": 681.85,
-      "change": 0.0,
-      "volGainPct": 137.21,
+      "ticker": "ASHIMASYN",
+      "name": "Ashima",
+      "close": 10.93,
+      "change": 1.29,
+      "volGainPct": 134.02,
+      "isPositive": true
+    },
+    {
+      "ticker": "VENKEYS",
+      "name": "Venky's (india)",
+      "close": 1369.1,
+      "change": 3.31,
+      "volGainPct": 133.69,
+      "isPositive": true
+    },
+    {
+      "ticker": "SHYAMCENT",
+      "name": "Shyam Century Ferrous",
+      "close": 5.35,
+      "change": 19.9,
+      "volGainPct": 132.48,
+      "isPositive": true
+    },
+    {
+      "ticker": "SAGCEM",
+      "name": "Sagar Cements",
+      "close": 124.68,
+      "change": -6.4,
+      "volGainPct": 120.57,
       "isPositive": false
     },
     {
-      "ticker": "SIMPLEXINF",
-      "name": "Simplex Infrastructures",
-      "close": 241.75,
-      "change": -1.2,
-      "volGainPct": 136.62,
-      "isPositive": false
+      "ticker": "BALAMINES",
+      "name": "Balaji Amines",
+      "close": 1660.0,
+      "change": 6.47,
+      "volGainPct": 119.11,
+      "isPositive": true
     },
     {
-      "ticker": "SAMBHAAV",
-      "name": "Sambhaav Media",
-      "close": 4.8,
-      "change": -2.4,
-      "volGainPct": 134.61,
+      "ticker": "JINDRILL",
+      "name": "Jindal Drilling And Industries",
+      "close": 496.75,
+      "change": 0.53,
+      "volGainPct": 117.61,
+      "isPositive": true
+    },
+    {
+      "ticker": "TNPETRO",
+      "name": "Tamilnadu Petroproducts",
+      "close": 99.32,
+      "change": 4.14,
+      "volGainPct": 116.34,
+      "isPositive": true
+    },
+    {
+      "ticker": "NOIDATOLL",
+      "name": "Noida Toll Bridge Company",
+      "close": 3.46,
+      "change": 9.49,
+      "volGainPct": 113.99,
+      "isPositive": true
+    },
+    {
+      "ticker": "LICHSGFIN",
+      "name": "Lic Housing Finance",
+      "close": 551.35,
+      "change": -1.1,
+      "volGainPct": 109.15,
       "isPositive": false
     },
     {
       "ticker": "OMAXAUTO",
       "name": "Omax Autos",
-      "close": 181.78,
-      "change": -3.7,
-      "volGainPct": 132.42,
+      "close": 178.12,
+      "change": -2.0,
+      "volGainPct": 106.99,
       "isPositive": false
     },
     {
-      "ticker": "VGUARD",
-      "name": "V-guard Industries",
-      "close": 277.15,
-      "change": 2.81,
-      "volGainPct": 131.31,
+      "ticker": "IFCI",
+      "name": "Ifci",
+      "close": 49.02,
+      "change": 4.09,
+      "volGainPct": 99.922,
       "isPositive": true
     },
     {
-      "ticker": "SADBHAV",
-      "name": "Sadbhav Engineering",
-      "close": 5.55,
-      "change": -3.6,
-      "volGainPct": 129.6,
-      "isPositive": false
-    },
-    {
-      "ticker": "NECCLTD",
-      "name": "North Eastern Carrying Corporation",
-      "close": 22.35,
-      "change": 4.97,
-      "volGainPct": 129.5,
+      "ticker": "JUSTDIAL",
+      "name": "Just Dial",
+      "close": 671.1,
+      "change": 1.36,
+      "volGainPct": 96.977,
       "isPositive": true
     },
     {
-      "ticker": "WINDMACHIN",
-      "name": "Windsor Machines",
-      "close": 260.45,
-      "change": -1.6,
-      "volGainPct": 129.16,
-      "isPositive": false
-    },
-    {
-      "ticker": "ANANTRAJ",
-      "name": "Anant Raj",
-      "close": 386.9,
-      "change": -0.2,
-      "volGainPct": 128.17,
-      "isPositive": false
-    },
-    {
-      "ticker": "VEDL",
-      "name": "Vedanta",
-      "close": 229.0,
-      "change": 5.34,
-      "volGainPct": 125.52,
+      "ticker": "BASML",
+      "name": "Bannari Amman Spinning Mills",
+      "close": 21.06,
+      "change": 1.2,
+      "volGainPct": 95.558,
       "isPositive": true
     },
     {
-      "ticker": "ALMONDZ",
-      "name": "Almondz Global Securities",
-      "close": 11.99,
-      "change": -4.0,
-      "volGainPct": 121.78,
-      "isPositive": false
-    },
-    {
-      "ticker": "RAMCOSYS",
-      "name": "Ramco Systems",
-      "close": 531.25,
-      "change": 0.71,
-      "volGainPct": 118.72,
+      "ticker": "ICIL",
+      "name": "Indo Count Industries",
+      "close": 724.7,
+      "change": 5.64,
+      "volGainPct": 90.513,
       "isPositive": true
     },
     {
-      "ticker": "FLEXITUFF",
-      "name": "Flexituff International",
-      "close": 2.61,
-      "change": 1.95,
-      "volGainPct": 116.08,
+      "ticker": "HTMEDIA",
+      "name": "Ht Media",
+      "close": 23.22,
+      "change": -2.8,
+      "volGainPct": 89.848,
+      "isPositive": false
+    },
+    {
+      "ticker": "APOLLOTYRE",
+      "name": "Apollo Tyres",
+      "close": 433.2,
+      "change": 0.77,
+      "volGainPct": 87.649,
+      "isPositive": true
+    },
+    {
+      "ticker": "ELECON",
+      "name": "Elecon Engineering Company",
+      "close": 401.35,
+      "change": 0.19,
+      "volGainPct": 85.582,
+      "isPositive": true
+    },
+    {
+      "ticker": "RSSOFTWARE",
+      "name": "R. S. Software (india)",
+      "close": 29.79,
+      "change": -0.7,
+      "volGainPct": 83.147,
+      "isPositive": false
+    },
+    {
+      "ticker": "HERITGFOOD",
+      "name": "Heritage Foods",
+      "close": 353.35,
+      "change": 4.35,
+      "volGainPct": 79.225,
+      "isPositive": true
+    },
+    {
+      "ticker": "VSTIND",
+      "name": "Vst Industries",
+      "close": 187.55,
+      "change": 1.31,
+      "volGainPct": 78.691,
       "isPositive": true
     },
     {
       "ticker": "WHEELS",
       "name": "Wheels India",
-      "close": 1995.9,
-      "change": -1.7,
-      "volGainPct": 115.81,
+      "close": 1922.4,
+      "change": -3.6,
+      "volGainPct": 78.612,
       "isPositive": false
     },
     {
-      "ticker": "ASIANTILES",
-      "name": "Asian Granito India",
-      "close": 31.33,
+      "ticker": "ORIENTALTL",
+      "name": "Oriental Trimex",
+      "close": 3.92,
+      "change": 8.28,
+      "volGainPct": 78.496,
+      "isPositive": true
+    },
+    {
+      "ticker": "BLKASHYAP",
+      "name": "B. L. Kashyap And Sons",
+      "close": 47.59,
+      "change": 5.75,
+      "volGainPct": 77.738,
+      "isPositive": true
+    },
+    {
+      "ticker": "JHS",
+      "name": "Jhs Svendgaard Laboratories",
+      "close": 7.1,
+      "change": 3.04,
+      "volGainPct": 77.323,
+      "isPositive": true
+    },
+    {
+      "ticker": "LUXIND",
+      "name": "Lux Industries",
+      "close": 1208.1,
+      "change": 1.52,
+      "volGainPct": 70.132,
+      "isPositive": true
+    },
+    {
+      "ticker": "RSYSTEMS",
+      "name": "R Systems International",
+      "close": 240.26,
+      "change": -0.6,
+      "volGainPct": 67.193,
+      "isPositive": false
+    },
+    {
+      "ticker": "INDOTHAI",
+      "name": "Indo Thai Securities",
+      "close": 18.75,
+      "change": -5.5,
+      "volGainPct": 64.823,
+      "isPositive": false
+    },
+    {
+      "ticker": "NITINSPIN",
+      "name": "Nitin Spinners",
+      "close": 760.55,
+      "change": 4.83,
+      "volGainPct": 64.365,
+      "isPositive": true
+    },
+    {
+      "ticker": "RELINFRA",
+      "name": "Reliance Infrastructure",
+      "close": 50.46,
+      "change": 1.98,
+      "volGainPct": 59.883,
+      "isPositive": true
+    },
+    {
+      "ticker": "GENUSPAPER",
+      "name": "Genus Paper & Boards",
+      "close": 9.21,
+      "change": -1.4,
+      "volGainPct": 55.804,
+      "isPositive": false
+    },
+    {
+      "ticker": "DPSCLTD",
+      "name": "Dpsc",
+      "close": 6.63,
+      "change": -1.3,
+      "volGainPct": 53.578,
+      "isPositive": false
+    },
+    {
+      "ticker": "HEROMOTOCO",
+      "name": "Hero Motocorp",
+      "close": 5260.0,
+      "change": -1.3,
+      "volGainPct": 53.527,
+      "isPositive": false
+    },
+    {
+      "ticker": "CONCOR",
+      "name": "Container Corporation Of India",
+      "close": 387.0,
+      "change": -1.2,
+      "volGainPct": 51.758,
+      "isPositive": false
+    },
+    {
+      "ticker": "TANLA",
+      "name": "Tanla Solutions",
+      "close": 539.65,
+      "change": 5.4,
+      "volGainPct": 51.686,
+      "isPositive": true
+    },
+    {
+      "ticker": "SURYAROSNI",
+      "name": "Surya Roshni",
+      "close": 196.58,
+      "change": 1.49,
+      "volGainPct": 50.337,
+      "isPositive": true
+    },
+    {
+      "ticker": "ESCORTS",
+      "name": "Escorts",
+      "close": 2458.7,
+      "change": -0.8,
+      "volGainPct": 50.012,
+      "isPositive": false
+    },
+    {
+      "ticker": "TPLPLASTEH",
+      "name": "Tpl Plastech",
+      "close": 84.25,
+      "change": 1.77,
+      "volGainPct": 49.504,
+      "isPositive": true
+    },
+    {
+      "ticker": "AURIONPRO",
+      "name": "Aurionpro Solutions",
+      "close": 496.8,
+      "change": 3.08,
+      "volGainPct": 47.799,
+      "isPositive": true
+    },
+    {
+      "ticker": "RKFORGE",
+      "name": "Ramkrishna Forgings",
+      "close": 939.15,
+      "change": 2.62,
+      "volGainPct": 47.203,
+      "isPositive": true
+    },
+    {
+      "ticker": "PCJEWELLER",
+      "name": "Pc Jeweller",
+      "close": 12.49,
+      "change": 0.48,
+      "volGainPct": 46.127,
+      "isPositive": true
+    },
+    {
+      "ticker": "TVVISION",
+      "name": "Tv Vision",
+      "close": 1.41,
+      "change": 4.44,
+      "volGainPct": 45.15,
+      "isPositive": true
+    },
+    {
+      "ticker": "TRITURBINE",
+      "name": "Triveni Turbine",
+      "close": 462.5,
+      "change": -2.0,
+      "volGainPct": 44.434,
+      "isPositive": false
+    },
+    {
+      "ticker": "APLLTD",
+      "name": "Alembic Pharmaceuticals",
+      "close": 1179.9,
+      "change": 3.27,
+      "volGainPct": 43.69,
+      "isPositive": true
+    },
+    {
+      "ticker": "REFEX",
+      "name": "Refex Industries",
+      "close": 182.78,
+      "change": 2.15,
+      "volGainPct": 41.375,
+      "isPositive": true
+    },
+    {
+      "ticker": "FCSSOFT",
+      "name": "Fcs Software Solutions",
+      "close": 1.26,
+      "change": 9.56,
+      "volGainPct": 40.403,
+      "isPositive": true
+    },
+    {
+      "ticker": "GVKPIL",
+      "name": "Gvk Power & Infrastructure",
+      "close": 1.68,
+      "change": 1.81,
+      "volGainPct": 39.965,
+      "isPositive": true
+    },
+    {
+      "ticker": "TVSELECT",
+      "name": "Tvs Electronics",
+      "close": 371.7,
+      "change": 4.01,
+      "volGainPct": 39.874,
+      "isPositive": true
+    },
+    {
+      "ticker": "NIITLTD",
+      "name": "Niit",
+      "close": 62.99,
       "change": -0.1,
-      "volGainPct": 114.47,
+      "volGainPct": 39.437,
       "isPositive": false
     },
     {
-      "ticker": "SDBL",
-      "name": "Som Distilleries & Breweries",
-      "close": 60.45,
-      "change": -5.1,
-      "volGainPct": 107.41,
-      "isPositive": false
-    },
-    {
-      "ticker": "BATAINDIA",
-      "name": "Bata India",
-      "close": 568.25,
-      "change": 1.22,
-      "volGainPct": 105.26,
-      "isPositive": true
-    },
-    {
-      "ticker": "UGARSUGAR",
-      "name": "The Ugar Sugar Works",
-      "close": 35.28,
-      "change": -2.8,
-      "volGainPct": 103.98,
-      "isPositive": false
-    },
-    {
-      "ticker": "KESORAMIND",
-      "name": "Kesoram Industries",
-      "close": 11.01,
-      "change": 2.03,
-      "volGainPct": 103.67,
-      "isPositive": true
-    },
-    {
-      "ticker": "FMNL",
-      "name": "Future Market Networks",
-      "close": 6.91,
-      "change": 4.85,
-      "volGainPct": 102.01,
-      "isPositive": true
-    },
-    {
-      "ticker": "GOLDIAM",
-      "name": "Goldiam International",
-      "close": 266.75,
-      "change": -0.2,
-      "volGainPct": 96.29,
-      "isPositive": false
-    },
-    {
-      "ticker": "NAVINFLUOR",
-      "name": "Navin Fluorine International",
-      "close": 11193.0,
-      "change": -4.0,
-      "volGainPct": 95.709,
-      "isPositive": false
-    },
-    {
-      "ticker": "KANORICHEM",
-      "name": "Kanoria Chemicals & Industries",
-      "close": 172.34,
-      "change": 7.92,
-      "volGainPct": 94.994,
-      "isPositive": true
-    },
-    {
-      "ticker": "GTL",
-      "name": "Gtl",
-      "close": 5.08,
-      "change": -6.9,
-      "volGainPct": 91.939,
-      "isPositive": false
-    },
-    {
-      "ticker": "BLISSGVS",
-      "name": "Bliss Gvs Pharma",
-      "close": 715.95,
-      "change": 1.69,
-      "volGainPct": 91.784,
-      "isPositive": true
-    },
-    {
-      "ticker": "KANANIIND",
-      "name": "Kanani Industries",
-      "close": 1.16,
-      "change": -4.9,
-      "volGainPct": 91.478,
-      "isPositive": false
-    },
-    {
-      "ticker": "SALSTEEL",
-      "name": "S.a.l. Steel",
-      "close": 88.23,
-      "change": 8.0,
-      "volGainPct": 87.254,
-      "isPositive": true
-    },
-    {
-      "ticker": "JAMNAAUTO",
-      "name": "Jamna Auto Industries",
-      "close": 116.96,
-      "change": 4.86,
-      "volGainPct": 85.346,
-      "isPositive": true
-    },
-    {
-      "ticker": "HAVELLS",
-      "name": "Havells India",
-      "close": 1037.8,
-      "change": 2.24,
-      "volGainPct": 84.972,
-      "isPositive": true
-    },
-    {
-      "ticker": "KRBL",
-      "name": "Krbl",
-      "close": 358.4,
-      "change": 2.48,
-      "volGainPct": 82.435,
-      "isPositive": true
-    },
-    {
-      "ticker": "PRECWIRE",
-      "name": "Precision Wires India",
-      "close": 376.45,
-      "change": 4.43,
-      "volGainPct": 82.387,
-      "isPositive": true
-    },
-    {
-      "ticker": "VOLTAS",
-      "name": "Voltas",
-      "close": 1074.4,
-      "change": -3.1,
-      "volGainPct": 82.094,
-      "isPositive": false
-    },
-    {
-      "ticker": "ASTRAL",
-      "name": "Astral Poly Technik",
-      "close": 1105.0,
-      "change": -1.7,
-      "volGainPct": 78.72,
-      "isPositive": false
-    },
-    {
-      "ticker": "HINDZINC",
-      "name": "Hindustan Zinc",
-      "close": 527.5,
-      "change": 1.05,
-      "volGainPct": 78.484,
+      "ticker": "MARUTI",
+      "name": "Maruti Suzuki India",
+      "close": 13000.0,
+      "change": 0.94,
+      "volGainPct": 38.652,
       "isPositive": true
     },
     {
       "ticker": "PILITA",
       "name": "Pil Italica Lifestyle",
-      "close": 6.65,
-      "change": -1.4,
-      "volGainPct": 77.327,
+      "close": 6.78,
+      "change": 1.95,
+      "volGainPct": 38.211,
+      "isPositive": true
+    },
+    {
+      "ticker": "BIGBLOC",
+      "name": "Bigbloc Construction",
+      "close": 34.89,
+      "change": 1.86,
+      "volGainPct": 38.115,
+      "isPositive": true
+    },
+    {
+      "ticker": "ACC",
+      "name": "Acc",
+      "close": 1046.0,
+      "change": 1.04,
+      "volGainPct": 36.73,
+      "isPositive": true
+    },
+    {
+      "ticker": "BALMLAWRIE",
+      "name": "Balmer Lawrie & Company",
+      "close": 160.28,
+      "change": 1.91,
+      "volGainPct": 36.481,
+      "isPositive": true
+    },
+    {
+      "ticker": "SHARDACROP",
+      "name": "Sharda Cropchem",
+      "close": 632.9,
+      "change": 3.41,
+      "volGainPct": 34.785,
+      "isPositive": true
+    },
+    {
+      "ticker": "VBL",
+      "name": "Varun Beverages",
+      "close": 404.0,
+      "change": -2.6,
+      "volGainPct": 32.417,
       "isPositive": false
     },
     {
-      "ticker": "MARKSANS",
-      "name": "Marksans Pharma",
-      "close": 272.0,
-      "change": 1.72,
-      "volGainPct": 72.659,
-      "isPositive": true
-    },
-    {
-      "ticker": "ARVIND",
-      "name": "Arvind",
-      "close": 553.55,
-      "change": 4.57,
-      "volGainPct": 72.278,
-      "isPositive": true
-    },
-    {
-      "ticker": "CANTABIL",
-      "name": "Cantabil Retail India",
-      "close": 235.6,
-      "change": -4.1,
-      "volGainPct": 71.819,
-      "isPositive": false
-    },
-    {
-      "ticker": "RANASUG",
-      "name": "Rana Sugars",
-      "close": 11.85,
-      "change": -2.2,
-      "volGainPct": 70.873,
-      "isPositive": false
-    },
-    {
-      "ticker": "SURYAROSNI",
-      "name": "Surya Roshni",
-      "close": 193.69,
-      "change": 1.28,
-      "volGainPct": 69.276,
-      "isPositive": true
-    },
-    {
-      "ticker": "ELECTCAST",
-      "name": "Electrosteel Castings",
-      "close": 54.32,
-      "change": 5.06,
-      "volGainPct": 65.188,
-      "isPositive": true
-    },
-    {
-      "ticker": "INDORAMA",
-      "name": "Indo Rama Synthetics (india)",
-      "close": 75.49,
-      "change": 2.17,
-      "volGainPct": 64.007,
-      "isPositive": true
-    },
-    {
-      "ticker": "BROOKS",
-      "name": "Brooks Laboratories",
-      "close": 61.41,
-      "change": 1.45,
-      "volGainPct": 63.418,
-      "isPositive": true
-    },
-    {
-      "ticker": "ULTRACEMCO",
-      "name": "Ultratech Cement",
-      "close": 11590.0,
-      "change": -3.3,
-      "volGainPct": 62.851,
-      "isPositive": false
-    },
-    {
-      "ticker": "SPARC",
-      "name": "Sun Pharma Advanced Research Company",
-      "close": 155.22,
-      "change": 2.06,
-      "volGainPct": 61.876,
-      "isPositive": true
-    },
-    {
-      "ticker": "TFCILTD",
-      "name": "Tourism Finance Corporation Of India",
-      "close": 99.9,
-      "change": -19.0,
-      "volGainPct": 60.931,
-      "isPositive": false
-    },
-    {
-      "ticker": "VSSL",
-      "name": "Vardhman Special Steels",
-      "close": 418.25,
-      "change": 3.13,
-      "volGainPct": 59.705,
-      "isPositive": true
-    },
-    {
-      "ticker": "SUNFLAG",
-      "name": "Sunflag Iron And Steel Company",
-      "close": 371.1,
-      "change": 2.06,
-      "volGainPct": 57.945,
-      "isPositive": true
-    },
-    {
-      "ticker": "JKLAKSHMI",
-      "name": "Jk Lakshmi Cement",
-      "close": 484.2,
-      "change": -1.1,
-      "volGainPct": 57.474,
-      "isPositive": false
-    },
-    {
-      "ticker": "SARDAEN",
-      "name": "Sarda Energy & Minerals",
-      "close": 449.45,
-      "change": 1.54,
-      "volGainPct": 57.253,
-      "isPositive": true
-    },
-    {
-      "ticker": "BRIGADE",
-      "name": "Brigade Enterprises",
-      "close": 546.9,
-      "change": 3.4,
-      "volGainPct": 56.64,
-      "isPositive": true
-    },
-    {
-      "ticker": "MAYURUNIQ",
-      "name": "Mayur Uniquoters",
-      "close": 679.45,
-      "change": 2.81,
-      "volGainPct": 55.854,
-      "isPositive": true
-    },
-    {
-      "ticker": "BHAGERIA",
-      "name": "Bhageria Industries",
-      "close": 326.55,
-      "change": 5.9,
-      "volGainPct": 54.923,
-      "isPositive": true
-    },
-    {
-      "ticker": "MPHASIS",
-      "name": "Mphasis",
-      "close": 2279.5,
-      "change": 1.28,
-      "volGainPct": 53.043,
-      "isPositive": true
-    },
-    {
-      "ticker": "VARDMNPOLY",
-      "name": "Vardhman Polytex",
-      "close": 3.9,
-      "change": -1.0,
-      "volGainPct": 52.728,
-      "isPositive": false
-    },
-    {
-      "ticker": "RENUKA",
-      "name": "Shree Renuka Sugars",
-      "close": 17.07,
-      "change": 0.05,
-      "volGainPct": 52.153,
-      "isPositive": true
-    },
-    {
-      "ticker": "DHAMPURSUG",
-      "name": "Dhampur Sugar Mills",
-      "close": 168.65,
-      "change": 1.71,
-      "volGainPct": 51.626,
-      "isPositive": true
-    },
-    {
-      "ticker": "TORNTPOWER",
-      "name": "Torrent Power",
-      "close": 1254.5,
-      "change": 3.5,
-      "volGainPct": 51.492,
-      "isPositive": true
-    },
-    {
-      "ticker": "DALMIASUG",
-      "name": "Dalmia Bharat Sugar And Industries",
-      "close": 463.6,
-      "change": -1.6,
-      "volGainPct": 51.289,
-      "isPositive": false
-    },
-    {
-      "ticker": "ADSL",
-      "name": "Allied Digital Services",
-      "close": 89.42,
-      "change": 2.46,
-      "volGainPct": 50.741,
-      "isPositive": true
-    },
-    {
-      "ticker": "ZUARI",
-      "name": "Zuari Agro Chemicals",
-      "close": 171.93,
+      "ticker": "GOLDIAM",
+      "name": "Goldiam International",
+      "close": 269.0,
       "change": 0.84,
-      "volGainPct": 49.022,
+      "volGainPct": 31.48,
       "isPositive": true
     },
     {
-      "ticker": "PRECAM",
-      "name": "Precision Camshafts",
-      "close": 102.44,
-      "change": 1.34,
-      "volGainPct": 48.74,
+      "ticker": "JINDWORLD",
+      "name": "Jindal Worldwide",
+      "close": 33.55,
+      "change": 10.0,
+      "volGainPct": 30.461,
       "isPositive": true
     },
     {
-      "ticker": "RAMASTEEL",
-      "name": "Rama Steel Tubes",
-      "close": 3.61,
-      "change": 2.84,
-      "volGainPct": 48.276,
+      "ticker": "JUBLFOOD",
+      "name": "Jubilant Foodworks",
+      "close": 394.6,
+      "change": -2.4,
+      "volGainPct": 30.129,
+      "isPositive": false
+    },
+    {
+      "ticker": "PAISALO",
+      "name": "S.e. Investments",
+      "close": 71.02,
+      "change": 0.8,
+      "volGainPct": 29.638,
       "isPositive": true
     },
     {
-      "ticker": "EIDPARRY",
-      "name": "Eid Parry India",
-      "close": 607.45,
-      "change": 0.86,
-      "volGainPct": 47.314,
+      "ticker": "BLUESTARCO",
+      "name": "Blue Star",
+      "close": 1549.0,
+      "change": -1.1,
+      "volGainPct": 29.129,
+      "isPositive": false
+    },
+    {
+      "ticker": "ASAHIINDIA",
+      "name": "Asahi India Glass",
+      "close": 1168.8,
+      "change": 1.63,
+      "volGainPct": 27.958,
       "isPositive": true
     },
     {
-      "ticker": "VIKASECO",
-      "name": "Vikas Ecotech",
-      "close": 0.79,
-      "change": 11.2,
-      "volGainPct": 47.148,
+      "ticker": "MTNL",
+      "name": "Mahanagar Telephone Nigam",
+      "close": 22.83,
+      "change": 2.05,
+      "volGainPct": 27.767,
+      "isPositive": true
+    },
+    {
+      "ticker": "VIPIND",
+      "name": "Vip Industries",
+      "close": 219.81,
+      "change": 2.08,
+      "volGainPct": 27.623,
+      "isPositive": true
+    },
+    {
+      "ticker": "MCX",
+      "name": "Multi Commodity Exchange Of India",
+      "close": 4023.0,
+      "change": 2.92,
+      "volGainPct": 27.301,
+      "isPositive": true
+    },
+    {
+      "ticker": "SHOPERSTOP",
+      "name": "Shoppers Stop",
+      "close": 439.65,
+      "change": 2.07,
+      "volGainPct": 27.285,
+      "isPositive": true
+    },
+    {
+      "ticker": "ATULAUTO",
+      "name": "Atul Auto",
+      "close": 372.85,
+      "change": 0.85,
+      "volGainPct": 26.827,
+      "isPositive": true
+    },
+    {
+      "ticker": "HPL",
+      "name": "Hpl Electric & Power",
+      "close": 272.0,
+      "change": 1.88,
+      "volGainPct": 25.717,
+      "isPositive": true
+    },
+    {
+      "ticker": "PENIND",
+      "name": "Pennar Industries",
+      "close": 163.91,
+      "change": 1.74,
+      "volGainPct": 23.591,
+      "isPositive": true
+    },
+    {
+      "ticker": "V2RETAIL",
+      "name": "V2 Retail",
+      "close": 117.87,
+      "change": 5.24,
+      "volGainPct": 22.708,
+      "isPositive": true
+    },
+    {
+      "ticker": "TALBROAUTO",
+      "name": "Talbros Automotive Components",
+      "close": 458.3,
+      "change": 4.26,
+      "volGainPct": 21.926,
+      "isPositive": true
+    },
+    {
+      "ticker": "KTKBANK",
+      "name": "The Karnataka Bank",
+      "close": 260.6,
+      "change": -1.6,
+      "volGainPct": 21.45,
+      "isPositive": false
+    },
+    {
+      "ticker": "BFUTILITIE",
+      "name": "Bf Utilities",
+      "close": 392.05,
+      "change": -1.4,
+      "volGainPct": 21.19,
+      "isPositive": false
+    },
+    {
+      "ticker": "KOHINOOR",
+      "name": "Kohinoor Foods",
+      "close": 27.04,
+      "change": 4.84,
+      "volGainPct": 21.165,
+      "isPositive": true
+    },
+    {
+      "ticker": "ALLCARGO",
+      "name": "Allcargo Logistics",
+      "close": 8.39,
+      "change": 3.32,
+      "volGainPct": 20.744,
+      "isPositive": true
+    },
+    {
+      "ticker": "MAHLIFE",
+      "name": "Mahindra Lifespace Developers",
+      "close": 293.45,
+      "change": 5.7,
+      "volGainPct": 20.551,
+      "isPositive": true
+    },
+    {
+      "ticker": "A2ZINFRA",
+      "name": "A2z Infra Engineering",
+      "close": 14.16,
+      "change": 4.88,
+      "volGainPct": 20.515,
+      "isPositive": true
+    },
+    {
+      "ticker": "TIMETECHNO",
+      "name": "Time Technoplast",
+      "close": 213.11,
+      "change": 5.25,
+      "volGainPct": 20.451,
+      "isPositive": true
+    },
+    {
+      "ticker": "MENONBE",
+      "name": "Menon Bearings",
+      "close": 371.75,
+      "change": 3.12,
+      "volGainPct": 19.505,
+      "isPositive": true
+    },
+    {
+      "ticker": "NDL",
+      "name": "Nandan Denim",
+      "close": 2.4,
+      "change": 4.8,
+      "volGainPct": 19.492,
       "isPositive": true
     }
   ],
-  "tradingDate": "2026-12-31",
-  "lastUpdated": "2027-01-01T02:57:55.635139+05:30",
+  "tradingDate": "2027-01-01",
+  "lastUpdated": "2027-01-02T03:15:38.329117+05:30",
   "source": "chartink_eod_scanner",
   "icStocks": [
     {
       "sr": 1,
-      "name": "Nelcast Limited",
-      "ticker": "NELCAST",
-      "close": 214.36,
-      "change": 18.81,
-      "volGainPct": 317.42,
+      "name": "Ujaas Energy Ltd",
+      "ticker": "UEL",
+      "close": 179.07,
+      "change": 20.0,
+      "volGainPct": 0.0,
       "isPositive": true,
-      "volume": 13750243
+      "volume": 132420
     },
     {
       "sr": 2,
-      "name": "Dolphin Offshore Enterprises (India) Ltd",
-      "ticker": "DOLPHIN",
-      "close": 548.6,
-      "change": 13.2,
+      "name": "Sai Silks (Kalamandir) Ltd",
+      "ticker": "KALAMANDIR",
+      "close": 100.03,
+      "change": 15.27,
       "volGainPct": 0.0,
       "isPositive": true,
-      "volume": 2839364
+      "volume": 39983096
     },
     {
       "sr": 3,
-      "name": "United Polyfab Gujarat Ltd",
-      "ticker": "UNITEDPOLY",
-      "close": 57.78,
-      "change": 11.98,
-      "volGainPct": 0.0,
+      "name": "Jindal Poly Investment And Finance Company Limited",
+      "ticker": "JPOLYINVST",
+      "close": 1202.1,
+      "change": 14.37,
+      "volGainPct": 304.08,
       "isPositive": true,
-      "volume": 1182415
+      "volume": 68803
     },
     {
       "sr": 4,
-      "name": "Sheetal Cool Products Ltd",
-      "ticker": "SCPL",
-      "close": 1029.9,
-      "change": 9.57,
-      "volGainPct": 0.0,
+      "name": "Gna Axles Limited",
+      "ticker": "GNA",
+      "close": 539.85,
+      "change": 11.94,
+      "volGainPct": 346.78,
       "isPositive": true,
-      "volume": 455581
+      "volume": 3110288
     },
     {
       "sr": 5,
-      "name": "Ador Welding Ltd",
-      "ticker": "ADOR",
-      "close": 1370.8,
-      "change": 8.5,
+      "name": "Affle India Ltd",
+      "ticker": "AFFLE",
+      "close": 1681.1,
+      "change": 9.39,
       "volGainPct": 0.0,
       "isPositive": true,
-      "volume": 73425
+      "volume": 3139494
     },
     {
       "sr": 6,
-      "name": "Capri Global Capital Limited",
-      "ticker": "CGCL",
-      "close": 232.78,
-      "change": 8.24,
-      "volGainPct": 0.0,
+      "name": "Steel Strips Wheels Limited",
+      "ticker": "SSWL",
+      "close": 514.15,
+      "change": 8.92,
+      "volGainPct": 192.11,
       "isPositive": true,
-      "volume": 14282519
+      "volume": 3250442
     },
     {
       "sr": 7,
-      "name": "SAL Steel",
-      "ticker": "SALSTEEL",
-      "close": 88.23,
-      "change": 8.01,
-      "volGainPct": 87.254,
+      "name": "Balaji Telefilms Limited",
+      "ticker": "BALAJITELE",
+      "close": 96.94,
+      "change": 8.76,
+      "volGainPct": 327.24,
       "isPositive": true,
-      "volume": 351351
+      "volume": 6626775
     }
   ]
 }
